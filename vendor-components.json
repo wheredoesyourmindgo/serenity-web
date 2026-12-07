@@ -93,6 +93,12 @@
         "src/hooks/use-highlighted-code.ts",
         "src/lib/highlighter.tsx"
       ]
+    },
+    {
+      "name": "utils",
+      "source": "shadcn",
+      "spec": "utils",
+      "paths": ["src/lib/utils.ts"]
     }
   ]
 }
